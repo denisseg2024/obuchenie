@@ -452,6 +452,106 @@
       flex-wrap:wrap;
       background:rgba(0,0,0,0.15);
     }
+
+    /* --- Мобильная адаптация --- */
+    @media (max-width: 480px) {
+      /* Уменьшаем отступы и размеры */
+      body{
+        font-size:14px;
+      }
+      header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:8px;
+      }
+      .brand{
+        width:100%;
+        justify-content:flex-start;
+      }
+      .brand h1{
+        font-size:18px;
+      }
+      .nav{
+        width:100%;
+        justify-content:space-between;
+        flex-wrap:wrap;
+      }
+      .nav .tab{
+        flex: 1 0 45%;
+        margin:4px 0;
+        text-align:center;
+        font-size:12px;
+        padding:6px 8px;
+      }
+      .chip{
+        width:100%;
+        justify-content:flex-start;
+      }
+      main{
+        grid-template-columns:1fr;
+      }
+      aside{
+        border-right:none;
+        border-bottom:var(--border);
+        padding:10px;
+      }
+      .runeGrid{
+        grid-template-columns:repeat(3, 1fr);
+        max-height:none;
+      }
+      .runeBtn{
+        padding:6px 4px;
+      }
+      .runeBtn .g{
+        font-size:22px;
+      }
+      .runeBtn .n{
+        font-size:9px;
+      }
+      .progress, .note, .search{
+        padding:8px;
+      }
+      .progress .row span{
+        font-size:11px;
+      }
+      section .card{
+        padding:12px;
+      }
+      .hero h2{
+        font-size:18px;
+      }
+      .hero p{
+        font-size:12px;
+      }
+      .actions .btn{
+        padding:6px 10px;
+        font-size:12px;
+      }
+      .sig .glyph{
+        width:80px;
+        height:80px;
+        font-size:48px;
+      }
+      .sig .name b{
+        font-size:14px;
+      }
+      .sig .name span{
+        font-size:10px;
+      }
+      .mini, .mini.good, .mini.bad, .mini.warn{
+        font-size:11px;
+        padding:8px;
+      }
+      .meaning .k b{
+        font-size:11px;
+      }
+      .meaning .v{
+        font-size:11px;
+      }
+      .gridMeaning{
+        grid-template-columns:1fr;
+      }
+    }
   </style>
 </head>
 <body>
